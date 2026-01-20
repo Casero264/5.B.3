@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Múltiplo de 7</title>
+</head>
+<body>
+    <script type="text/javascript">
+        function parImpar( num ) {
+            if ( num %2==0) {
+                return "par";
+            }
+            else {
+                return "impar";
+            }
+        }
+        function diceImpar() {
+           let numero=(prompt("Dime un número"));
+           let resultado = parImpar(numero);
+           alert("El número "+numero+" es " + resultado);
+        }
+        function sumaNumeros() {
+        let numero1=(prompt("Dime un número"));
+        let numero2=(prompt("Dime otro número"));
+        let suma=numero1+numero2;
+        alert("La suma de " + numero1 + " y " + numero2 +" es " + suma)
+        }
+    </script>
+    <button onclick="sumaNumeros()">Súma Números</button>
+    <button onclick="diceImpar()">Par o impar</button>
+</body>
+</html>
